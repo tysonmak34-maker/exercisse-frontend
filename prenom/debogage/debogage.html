@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AlukuBia Catalogue</title>
+
+    <link rel="stylesheet" href="debogage.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>Mini catalogue</h1>
+        <p>Découvrez nos produits</p>
+    </header>
+
+    <nav class="navigation">
+        <a href="#catalogue">Produits</a>
+        <a href="#infos">Informations</a>
+    </nav>
+
+    <main id="catalogue" class="container">
+
+        <section class="filtres">
+
+            <label for="prixMaximum">
+                Prix maximum :
+            </label>
+
+            <input
+                type="number"
+                id="prixMaximum"
+                value="50"
+                min="0"
+            >
+
+            <button id="filtrer">
+                Filtrer
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Nos produits</h2>
+
+            <div
+                id="produits"
+                class="grilleProduits">
+            </div>
+
+        </section>
+
+        <aside class="compteur" id="infos">
+
+            <p id="nombreProduits">
+                Cliquez sur Filtrer.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <footer class="pied">
+        <p>
+            Exercice de révision HTML / CSS / JavaScript
+        </p>
+    </footer>
+
+    <script src="debogage.js"></script>
+
+</body>
+
+</html>

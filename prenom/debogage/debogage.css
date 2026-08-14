@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+.hero {
+    padding: 30px;
+    background-color: #263d63;
+    color: white;
+    text-align: center;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    background-color: #182a45;
+    padding: 12px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+.navigation a:hover {
+    background-color: white;
+    color: #182a45;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.filtres {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.filtres input {
+    width: 100px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+.filtres button {
+    padding: 9px 18px;
+    background-color: #263d63;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.grilleProduits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.produit {
+    width: calc(33.33% - 18px);
+    background-color: white;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.15);
+
+    animation: entrer 0.4s ease;
+}
+
+.produit:hover {
+    transform: scale(1.03);
+}
+
+.disponible {
+    color: green;
+    font-weight: bold;
+}
+
+.indisponible {
+    color: red;
+    font-weight: bold;
+}
+
+.compteur {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #e8edf5;
+}
+
+.pied {
+    text-align: center;
+    padding: 20px;
+}
+
+@keyframes entrer {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Version mobile */
+
+@media screen and (max-width: 650px) {
+
+    .filtres {
+        flex-direction: column;
+    }
+
+    .produit {
+        width: 100%;
+    }
+}

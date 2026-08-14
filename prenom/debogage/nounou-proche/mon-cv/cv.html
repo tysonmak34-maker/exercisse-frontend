@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CV - Wini Dekon</title>
+
+    <link rel="stylesheet" href="cv.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <h2 class="logo">WD</h2>
+
+            <ul class="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#formations">Formations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <section id="accueil" class="accueil">
+
+            <div class="photo-container">
+                <img src="pic.jpg"
+                     alt="Photo de profil"
+                     class="">
+            </div>
+
+            <div class="presentation">
+
+                <p class="bonjour">Bonjour, je suis</p>
+
+                <h1>Wini Dekon</h1>
+
+                <h2>Développeur Web</h2>
+
+                <p>
+                    Passionné par le numérique, le développement web
+                    et la création d'interfaces modernes.
+                </p>
+
+                <a href="#contact" class="btn">
+                    Me contacter
+                </a>
+
+            </div>
+
+        </section>
+
+    </header>
+
+
+    <main>
+
+        <!-- PROFIL -->
+        <section id="profil" class="section">
+
+            <h2 class="titre-section">À propos de moi</h2>
+
+            <div class="carte profil">
+
+                <p>
+                    Je suis actuellement en apprentissage dans le domaine
+                    du développement web.
+                </p>
+
+                <p>
+                    J'apprends à créer des sites Internet en utilisant
+                    HTML, CSS et JavaScript.
+                </p>
+
+                <p>
+                    Je suis motivé, curieux et j'aime découvrir
+                    de nouvelles technologies.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPETENCES -->
+        <section id="competences" class="section section-grise">
+
+            <h2 class="titre-section">Mes compétences</h2>
+
+            <div id="listeCompetences"
+                 class="competences-container">
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCES -->
+        <section id="experiences" class="section">
+
+            <h2 class="titre-section">
+                Expériences professionnelles
+            </h2>
+
+            <div id="listeExperiences"
+                 class="experiences-container">
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMATIONS -->
+        <section id="formations"
+                 class="section section-grise">
+
+            <h2 class="titre-section">Formations</h2>
+
+            <div class="formations-container">
+
+                <article class="carte">
+
+                    <h3>Formation Développement Web</h3>
+
+                    <p class="date">
+                        2026
+                    </p>
+
+                    <p>
+                        Apprentissage de HTML, CSS, JavaScript
+                        et création de sites web.
+                    </p>
+
+                </article>
+
+
+                <article class="carte">
+
+                    <h3>Stage professionnel</h3>
+
+                    <p class="date">
+                        Mairie de Macouria
+                    </p>
+
+                    <p>
+                        Découverte du fonctionnement d'une collectivité,
+                        des outils numériques et de l'organisation
+                        professionnelle.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJETS -->
+        <section class="section">
+
+            <h2 class="titre-section">Mes projets</h2>
+
+            <div class="projets-container">
+
+                <article class="carte projet">
+
+                    <span>🛒</span>
+
+                    <h3>Mini catalogue</h3>
+
+                    <p>
+                        Création d'un catalogue dynamique avec JavaScript
+                        permettant d'afficher et de filtrer des produits.
+                    </p>
+
+                </article>
+
+
+                <article class="carte projet">
+
+                    <span>🧮</span>
+
+                    <h3>Calculatrice</h3>
+
+                    <p>
+                        Création d'une calculatrice interactive
+                        en HTML, CSS et JavaScript.
+                    </p>
+
+                </article>
+
+
+                <article class="carte projet">
+
+                    <span>📱</span>
+
+                    <h3>Application Web</h3>
+
+                    <p>
+                        Travail sur plusieurs idées d'applications
+                        utilisant des interfaces web modernes.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact"
+                 class="section contact">
+
+            <h2 class="titre-section">Contact</h2>
+
+            <div class="contact-container">
+
+                <p>
+                    📧
+                    <strong>Email :</strong>
+                    shawnman973@gmail.com
+                </p>
+
+                <p>
+                    📱
+                    <strong>Téléphone :</strong>
+                    06 94 42 03 63
+                </p>
+
+                <p>
+                    📍
+                    <strong>Localisation :</strong>
+                    Guyane française
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="annee"></span>
+            Wini Dekon - CV en ligne
+        </p>
+
+        <button id="hautPage">
+            ↑
+        </button>
+
+    </footer>
+
+
+    <script src="cv.js"></script>
+
+</body>
+</html>

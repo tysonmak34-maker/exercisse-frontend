@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    padding: 35px;
+    background-color: #222;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    animation: apparition 1.5s;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+.boutons {
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+
+#catalogue {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.carte {
+    width: 220px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-8px);
+}
+
+.carte h2 {
+    margin-top: 0;
+}
+
+.prix {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.petit-prix {
+    color: green;
+    font-weight: bold;
+}
+
+.premium {
+    color: darkorange;
+    font-weight: bold;
+}
+
+#messagePanier {
+    margin-top: 25px;
+    font-weight: bold;
+    color: green;
+}
+
+#compteur {
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+
+    #catalogue {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carte {
+        width: 90%;
+    }
+
+    button {
+        width: 90%;
+    }
+}

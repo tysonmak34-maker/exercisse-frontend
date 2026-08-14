@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nounou Proche</title>
+
+    <link rel="stylesheet" href="nounou.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">👶 Nounou Proche</div>
+
+        <nav>
+            <button id="btnAccueil">Accueil</button>
+            <button id="btnFavoris">Favoris</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h1>Trouvez une assistante maternelle près de chez vous</h1>
+
+            <p>
+                Recherchez les assistantes maternelles disponibles
+                autour de votre domicile.
+            </p>
+
+            <div class="recherche">
+
+                <input
+                    type="text"
+                    id="recherche"
+                    placeholder="Ville ou nom de l'assistante maternelle"
+                >
+
+                <select id="distance">
+                    <option value="100">Toutes les distances</option>
+                    <option value="2">Moins de 2 km</option>
+                    <option value="5">Moins de 5 km</option>
+                    <option value="10">Moins de 10 km</option>
+                </select>
+
+                <select id="disponibilite">
+                    <option value="toutes">Toutes</option>
+                    <option value="disponible">Disponibles</option>
+                </select>
+
+                <button id="btnRechercher">
+                    Rechercher
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="compteur">
+
+            <h2>
+                Assistantes maternelles proches
+            </h2>
+
+            <p id="nombreResultats"></p>
+
+        </section>
+
+
+        <section
+            id="listeAssistantes"
+            class="liste-assistantes"
+        ></section>
+
+
+        <section
+            id="message"
+            class="message"
+        ></section>
+
+    </main>
+
+
+    <div
+        id="modal"
+        class="modal"
+    >
+
+        <div class="modal-contenu">
+
+            <button
+                id="fermerModal"
+                class="fermer"
+            >
+                ×
+            </button>
+
+            <div id="profilModal"></div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <p>
+            © 2026 Nounou Proche - Mise en relation parents et assistantes maternelles
+        </p>
+
+    </footer>
+
+
+    <script src="nounou.js"></script>
+
+</body>
+</html>

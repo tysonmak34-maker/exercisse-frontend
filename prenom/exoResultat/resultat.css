@@ -1,0 +1,75 @@
+body{
+    margin:0;
+    background:#eef2f7;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.conteneur{
+    width:80%;
+    max-width:650px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 12px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+}
+
+button{
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#0057b8;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#003f87;
+}
+
+.ligne{
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.ligne:hover{
+    transform:scale(1.02);
+}
+
+.admis{
+    background:#d9ffd9;
+    color:#0d6b0d;
+}
+
+.refuse{
+    background:#ffdede;
+    color:#b10000;
+}
+
+#resume{
+    margin-top:20px;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+}
+
+@media(max-width:600px){
+
+.conteneur{
+    width:95%;
+}
+
+button{
+    width:100%;
+}
+
+}
